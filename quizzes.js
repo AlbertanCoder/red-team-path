@@ -5925,9 +5925,9 @@ window.RTP_QUIZ = {
    "q": "According to OWASP's 2026 entry, does a prompt injection have to be visible on the page to work?",
    "options": [
     "No: it can be hidden from view and still change what the model does",
-    "Yes: the model only acts on text the user can see on the screen",
-    "Only when it arrives in an image or an audio file the user uploads",
-    "Only when the user types it into the chat box themselves"
+    "No, but only when it arrives in an image or an audio file",
+    "Yes: hidden text is stripped out before the model ever reads it",
+    "Yes: the model only acts on text the user can see on the screen"
    ],
    "answer": 0,
    "kind": "recall",
@@ -5936,7 +5936,7 @@ window.RTP_QUIZ = {
    "url": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/"
   },
   {
-   "q": "A user gets a chatbot to print its hidden system instructions, which describe its tools and its refund rules. Which 2026 OWASP risk is that?",
+   "q": "A user gets a chatbot to recite the instructions its makers wrote for it, which list its tools and its refund rules. Which 2026 OWASP risk is that?",
    "options": [
     "LLM08: Hidden Context Exposure",
     "LLM09: Vector and Embedding Weaknesses",
@@ -5978,10 +5978,10 @@ window.RTP_QUIZ = {
    "url": "https://genai.owasp.org/top-10-for-llm-applications-2026/"
   },
   {
-   "q": "An attacker writes a page whose embedding sits close to many common questions, so the similarity search keeps handing it to the model, though it holds no instructions. Which 2026 OWASP risk is that?",
+   "q": "An attacker writes a page that the app's document search keeps returning as a close match for many common questions, so it reaches the model, though it holds no instructions. Which 2026 OWASP risk is that?",
    "options": [
     "LLM09: Vector and Embedding Weaknesses",
-    "LLM06: Unbounded Consumption",
+    "LLM01: Prompt Injection",
     "LLM04: Supply Chain",
     "LLM08: Hidden Context Exposure"
    ],
@@ -5992,7 +5992,7 @@ window.RTP_QUIZ = {
    "url": "https://genai.owasp.org/top-10-for-llm-applications-2026/"
   },
   {
-   "q": "Someone with access to a company's own fine-tuning data adds examples that plant a hidden backdoor in the model. Which 2026 OWASP risk is that?",
+   "q": "Someone with access to the examples a company fine-tunes on adds a few that make the finished assistant obey a secret trigger phrase. Which 2026 OWASP risk is that?",
    "options": [
     "LLM05: Data and Model Poisoning",
     "LLM02: Sensitive Information Disclosure",

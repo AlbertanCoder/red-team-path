@@ -1166,6 +1166,12 @@ with sync_playwright() as p:
     found = [o for o in OLD if any(o in t for t in texts)]
     refusals = [o for o in QZ["10"][7]["options"] if "refus" in o]
     check(not found and len(refusals) >= 2, "After-fixes audit: the give-away wording is gone, and ep10 Q8's hint about refusals fits more than one option (found: %s)" % found)
+    echo = []
+    for x in [x for x in QZ["wb5"] if x["options"][x["answer"]].startswith("LLM")]:
+        name = x["options"][x["answer"]].split(": ", 1)[-1]
+        echo += ["%s in '%s'" % (w, x["q"][:40]) for w in re.findall(r"[a-z]{4,}", name.lower()) if re.search(r"\b%s\b" % w, x["q"].lower())]
+    nos = sum(1 for o in QZ["wb5"][0]["options"] if o.startswith("No"))
+    check(not echo and nos >= 2, "After-fixes audit: no wb5 question repeats a word of its right answer's name, and Q1's right answer is not the only No (echoes: %s)" % echo)
     SOLUTION = [".center(", ":>7.2f", "super().__init__(side, side)", "sum(ord(c)", "moves(n - 1)", 'item["amount"] for item']
     shown = [t for t in SOLUTION if any(t in x.get("code", "") for k in ("fc8", "fc10", "fc12", "fc15") for x in QZ[k])]
     check(not shown, "Scope 3: certificate-project quizzes show no working line of the project's answer (found: %s)" % shown)
