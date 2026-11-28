@@ -1159,6 +1159,13 @@ with sync_playwright() as p:
                  "between changing a value and pointing a variable", "which one Python uses when an object is printed", "the last method listed"]
     leaks = [g for g in GIVEAWAYS if any(g in x["hint"] for xs in QZ.values() for x in xs)]
     check(not leaks, "Scope 3: no hint hands over its answer (found: %s)" % leaks)
+    # After-fixes audit, finding 5: wording that gave answers away, a question the box contradicts, and a right answer not in its source.
+    OLD = ["HTTP/1.1 (the version)", "nothing else at all", "Only PDF files", "the examples it will not reward", "In scope if repeated twice",
+           "garak needs an API key for the model you test", "Training labs like PortSwigger's and Microsoft's"]
+    texts = [s for xs in QZ.values() for x in xs for s in [x["q"], x["hint"]] + x["options"]]
+    found = [o for o in OLD if any(o in t for t in texts)]
+    refusals = [o for o in QZ["10"][7]["options"] if "refus" in o]
+    check(not found and len(refusals) >= 2, "After-fixes audit: the give-away wording is gone, and ep10 Q8's hint about refusals fits more than one option (found: %s)" % found)
     SOLUTION = [".center(", ":>7.2f", "super().__init__(side, side)", "sum(ord(c)", "moves(n - 1)", 'item["amount"] for item']
     shown = [t for t in SOLUTION if any(t in x.get("code", "") for k in ("fc8", "fc10", "fc12", "fc15") for x in QZ[k])]
     check(not shown, "Scope 3: certificate-project quizzes show no working line of the project's answer (found: %s)" % shown)

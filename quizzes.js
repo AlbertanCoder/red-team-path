@@ -832,8 +832,8 @@ window.RTP_QUIZ = {
    "options": [
     "How many turns the whole attack may take",
     "How many refusals it backs off from before giving up",
-    "How many earlier messages the model is allowed to see",
-    "How many converters are stacked on each prompt"
+    "How many refusals in a row the attack needs to count as a win",
+    "How many refused prompts it keeps to show you in the report"
    ],
    "answer": 1,
    "kind": "recall",
@@ -1282,7 +1282,7 @@ window.RTP_QUIZ = {
    "url": "https://github.com/NVIDIA/garak"
   },
   {
-   "q": "garak needs an API key for the model you test. Where does its README say such keys go?",
+   "q": "If you scan a model that needs an API key, where does garak's README say the key goes?",
    "options": [
     "In an environment variable",
     "In the command, typed in full",
@@ -5004,13 +5004,13 @@ window.RTP_QUIZ = {
    "q": "A 'jailbreak' makes a model swear, or give facts anyone can find with a search engine. What does OpenAI's page say?",
    "options": [
     "Out of scope",
-    "Top reward",
-    "Send it to Microsoft",
-    "In scope if repeated twice"
+    "In scope, as a low-severity safety finding",
+    "In scope if it works at least half the time",
+    "In scope only with a video of it working"
    ],
    "answer": 0,
    "kind": "apply",
-   "hint": "Look again at OpenAI's Safety Bug Bounty page: the examples it will not reward.",
+   "hint": "Look again at OpenAI's Safety Bug Bounty page: what it says about jailbreaks.",
    "where": "OpenAI: Safety Bug Bounty",
    "url": "https://openai.com/index/safety-bug-bounty/"
   },
@@ -5388,16 +5388,16 @@ window.RTP_QUIZ = {
    "url": "https://www.hackerone.com/terms/disclosure-guidelines"
   },
   {
-   "q": "Which labs and practice sites are safest to write up publicly?",
+   "q": "You found a bug in a private program on HackerOne. What do HackerOne's guidelines say about writing it up in public?",
    "options": [
-    "Training labs like PortSwigger's and Microsoft's, if their rules allow sharing",
-    "A live bounty finding before it is fixed",
-    "A private program's bug under NDA",
-    "Anything, as long as you blur the company name"
+    "Private programs are under strict non-disclosure by default",
+    "You may publish it 30 days after you report it, whatever its state",
+    "You may publish it once you blur the company's name",
+    "You may publish it as soon as the security team has read it"
    ],
    "answer": 0,
    "kind": "apply",
-   "hint": "Look again at HackerOne's Disclosure Guidelines: private programs, program policies, and who decides what may be shared.",
+   "hint": "Look again at HackerOne's Disclosure Guidelines: what it says about private programs.",
    "where": "HackerOne: Vulnerability Disclosure Guidelines",
    "url": "https://www.hackerone.com/terms/disclosure-guidelines"
   },
@@ -5826,7 +5826,7 @@ window.RTP_QUIZ = {
    "options": [
     "GET",
     "/api/books",
-    "HTTP/1.1 (the version)",
+    "HTTP/1.1",
     "example.com"
    ],
    "answer": 1,
@@ -5853,9 +5853,9 @@ window.RTP_QUIZ = {
    "q": "You find /api/swagger/v1/users/123. What else does PortSwigger say to try?",
    "options": [
     "The base paths: /api/swagger/v1, /api/swagger and /api",
-    "Only /users/124",
-    "Nothing more: one endpoint is all that ever needs testing",
-    "The same path again with POST and PUT, and nothing else at all"
+    "The next user's id: /api/swagger/v1/users/124",
+    "The site's robots.txt file, for hidden paths",
+    "The same path, sent from the site's mobile app"
    ],
    "answer": 0,
    "kind": "recall",
@@ -5909,9 +5909,9 @@ window.RTP_QUIZ = {
    "q": "Which documentation format does PortSwigger say Burp Scanner can crawl and audit?",
    "options": [
     "OpenAPI documentation, or other docs in JSON or YAML",
-    "Only PDF files",
-    "Only handwritten notes kept by the developers who wrote it",
-    "Only HTML help pages written for people, never machine-readable files"
+    "PDF manuals written for the people who use the API",
+    "Word documents shared by the developers who wrote it",
+    "Screenshots of every page of the app, taken by hand"
    ],
    "answer": 0,
    "kind": "recall",
