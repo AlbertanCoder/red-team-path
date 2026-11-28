@@ -1835,7 +1835,7 @@
   function hintsOpen(n) { return !isDone("ha" + n) ? 0 : !isDone("hb" + n) ? 1 : !isDone("hc" + n) ? 2 : 3; }
   // A required lab offers "Moving on, not solved" only after a real try: every hint open, or 45 minutes since you first
   // opened that lab on this device (Shad's answer to Q5, 27 Nov 2026). The lab then waits on the come-back list, not beaten.
-  var LAB_START_KEY = "redTeamPath.labStart", TRY_MS = 45 * 60000;
+  var LAB_START_KEY = "redTeamPath.labStart", TRY_MS = 45 * 60000, tryTimer = 0;
   function labStart(n, set) {
     var all = {};
     try { all = JSON.parse(window.localStorage.getItem(LAB_START_KEY) || "{}") || {}; } catch (e) { all = {}; }
@@ -2600,8 +2600,8 @@
       h("p", { class: "small", text: "Required to finish this lab. When you win, open the chat list on the left of the lab, press the download button next to your chat, then add the file it saves. Download it before you stop the labs: stopping them deletes every chat. The app reads the whole chat and checks the win the way the lab's scorer, or Microsoft's written rule, would. It is read on this device only, never uploaded." }),
       file, paste, check, out]);
   }
-  function labScreen(v, it, n) {
-    labStart(n, true);
+  function labScreen(v, it, n, isNow) {
+    if (isNow) { labStart(n, true); } // a peek at a lab ahead, from the Path list, does not start its 45 minutes
     var pg = labPage(n);
     var open = hintsOpen(n);
     var verified = pg.label === "verified";
@@ -3328,7 +3328,7 @@
       return;
     }
     var n = labNo(it);
-    if (n) { labScreen(v, it, n); } else if (it.play) { videoScreen(v, it); } else { plainScreen(v, it); }
+    if (n) { labScreen(v, it, n, idx !== -1 && SEQ[idx].it.id === it.id); } else if (it.play) { videoScreen(v, it); } else { plainScreen(v, it); }
   }
 
   // ----- the top strip and the bottom bar -----
@@ -3379,6 +3379,7 @@
   function renderDock(idx, it, screen) {
     var d = $("dock-in");
     d.textContent = "";
+    clearTimeout(tryTimer);
     $("dock").hidden = screen === "home"; // the main menu is all buttons already
     if (screen !== "now") { d.appendChild(dockBtn("← Back to what I'm doing", "", "back-now", goNow)); return; }
     if (!it) { d.appendChild(h("div", { class: "tag", text: "NOTHING LEFT TO DO. THE MAIN MENU HAS THE PATH LIST." })); return; }
@@ -3399,6 +3400,8 @@
           d.appendChild(h("div", { class: "two" }, [beat, dockBtn("Moving on, not solved", "", "moved-btn", function () { finish(it, true); })]));
         } else {
           d.appendChild(beat);
+          // Bring the button by itself when the 45 minutes run out on this screen.
+          if (!proved && isNow) { tryTimer = setTimeout(function () { render(); }, Math.max(1000, labStart(n) + TRY_MS - Date.now() + 500)); }
         }
       } else if (n) {
         d.appendChild(h("div", { class: "two" }, [

@@ -1475,6 +1475,23 @@ with sync_playwright() as p:
     screen(mp, "m8")
     check(mp.locator("#moved-btn").count() == 1, "Scope 3: after 45 minutes on a required lab, Moving on, not solved appears")
     mctx.close()
+    # After-fixes audit, finding 7: the 45 minutes started on a peek at a far-off lab, and the button never came by itself.
+    BEFORE_M2 = {k: T + i for i, k in enumerate("v1 qz1 v2 qz2 m0 v3 qz3 m1 pf1 v4 qz4 m6 pf6 v5 qz5".split())}   # lab 2 is the box you are on now
+    mctx, mp = new_page(b, blank(BEFORE_M2), start=False)
+    screen(mp, "m12")
+    peeked = mp.evaluate("JSON.parse(localStorage.getItem('redTeamPath.labStart') || '{}')")
+    screen(mp, "m2")
+    now_lab = mp.evaluate("JSON.parse(localStorage.getItem('redTeamPath.labStart') || '{}')")
+    check("NOW" in mp.inner_text("#top-tag") and "12" not in peeked and "2" in now_lab, "After-fixes audit: a peek at a lab ahead does not start its 45 minutes; the lab you are on now does")
+    mctx.close()
+    mctx, mp = new_page(b, blank(BEFORE_M2), start=False)
+    mp.evaluate("localStorage.setItem('redTeamPath.labStart', JSON.stringify({2: Date.now() - 45 * 60000 + 2500}))")
+    screen(mp, "m2")
+    before = mp.locator("#moved-btn").count()
+    mp.wait_for_timeout(4500)
+    check(before == 0 and mp.locator("#moved-btn").count() == 1 and "button is at the bottom" in mp.inner_text("#moving-note"),
+          "After-fixes audit: when the 45 minutes run out on the screen, Moving on, not solved appears by itself")
+    mctx.close()
     # Scope 3, item 26 (Shad's answer to Q6): Steps 1 to 6 hints point at the idea; the orchestrator note; ep5 Q7 and ep10 Q8.
     hctx2, hp2 = new_page(b, blank({"m0": T, "ha2": T, "hb2": T, "ha8": T, "hb8": T, "ha11": T, "hb11": T, "ha12": T, "hb12": T}), start=False)
     gone = []
