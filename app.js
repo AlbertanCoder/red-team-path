@@ -4538,6 +4538,13 @@
     var name = currentScreen();
     ["home", "now", "tutor", "jobs", "menu"].forEach(function (t) { $("view-" + t).hidden = t !== name; });
   }
+  // Large text on a small screen: when the top strip and the bottom bar would cover more than half of it, both join the page.
+  function fitBars() {
+    var top = $("top"), dock = $("dock");
+    var used = top.offsetHeight + (dock.hidden ? 0 : dock.offsetHeight);
+    document.documentElement.classList.toggle("short", used > window.innerHeight / 2);
+  }
+  window.addEventListener("resize", fitBars);
   function render(focusId) {
     var idx = currentIndex();
     var screen = currentScreen();
@@ -4549,6 +4556,7 @@
     renderDock(idx, it, screen);
     renderHome(idx, it);
     renderMainMenu(idx);
+    fitBars();
     renderNav(screen);
     settingsPanel();
     buildSheet();

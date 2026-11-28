@@ -1394,6 +1394,31 @@ with sync_playwright() as p:
     np_.keyboard.press("Enter")
     np_.wait_for_timeout(800)
     check(ticks(np_).get("pfpd2", 0) > 0 and "Saved" in np_.inner_text("#proof-link-status"), "After-fixes audit: Enter in a link box saves the links and says Saved")
+    # After-fixes audit, finding 8: with large text on a small phone the top strip and the bottom bar covered the lesson (up to 169% of the screen).
+    COVER = """() => {
+      var H = window.innerHeight;
+      function on(e) { if (!e || e.hidden) { return 0; } var r = e.getBoundingClientRect(); return Math.max(0, Math.min(r.bottom, H) - Math.max(r.top, 0)); }
+      return [Math.round(100 * (on(document.getElementById('top')) + on(document.getElementById('dock'))) / H), document.documentElement.scrollWidth - window.innerWidth,
+              getComputedStyle(document.getElementById('dock')).position];
+    }"""
+
+    def covered(page, box):
+        page.evaluate("location.hash = '#i-%s'" % box)
+        page.wait_for_timeout(300)
+        page.evaluate("window.scrollTo(0, (document.documentElement.scrollHeight - window.innerHeight) / 2)")
+        page.wait_for_timeout(150)
+        return page.evaluate(COVER)
+    lctx = b.new_context(viewport={"width": 320, "height": 568}, is_mobile=True, has_touch=True)
+    lctx.add_init_script("document.addEventListener('DOMContentLoaded', function () { document.documentElement.style.fontSize = '200%'; });")
+    lp = lctx.new_page()
+    lp.goto(base)
+    lp.wait_for_selector("#top-title")
+    lp.wait_for_timeout(300)
+    big = {box: covered(lp, box) for box in ("fc3", "ap1", "m2")}
+    lctx.close()
+    check(all(c[0] <= 50 and c[1] <= 0 for c in big.values()), "After-fixes audit: with text at 200%% on a 320 px phone the two bars cover at most half the screen, with no sideways scrolling (%s)" % big)
+    normal = {box: covered(np_, box) for box in ("fc3", "ap1", "m2")}
+    check(all(c[2] == "fixed" for c in normal.values()), "After-fixes audit: at normal text size the bottom bar still stays on screen (%s)" % normal)
     nctx.close()
     look = ep.evaluate("""(function () {
       var b = document.querySelector('#done-btn'); var cs = getComputedStyle(b);
