@@ -580,8 +580,71 @@ window.RTP_JOBS = {
       "open": true,
       "canada": "no",
       "where": "Hidden by the scan: location as posted is London, which is not open to someone working from Canada."
+    },
+    {
+      "id": "anthropic-safeguards-enforcement-analyst-child-safety-evalua",
+      "level": "new",
+      "title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
+      "who": "Anthropic",
+      "pay": "Pay not stated in the job feed",
+      "ask": "Found by the weekly scan. Nobody has read this ad for you yet: open it and judge it yourself. Location as posted: Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC.",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008",
+      "check": {
+        "type": "feed",
+        "kind": "greenhouse",
+        "board": "anthropic",
+        "title": "Safeguards Enforcement Analyst, Child Safety Evaluations"
+      },
+      "added": "2026-12-07",
+      "found": "2026-12-07",
+      "checked": "2026-12-07",
+      "open": true,
+      "canada": "no",
+      "where": "Hidden by the scan: location as posted is Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC, which is not open to someone working from Canada."
+    },
+    {
+      "id": "snorkel-ai-research-internship-open-benchmarks-red-team",
+      "level": "new",
+      "title": "Research Internship — Open Benchmarks Red Team",
+      "who": "Snorkel AI",
+      "pay": "Pay not stated in the job feed",
+      "ask": "Found by the weekly scan. Nobody has read this ad for you yet: open it and judge it yourself. Location as posted: San Francisco, CA (Hybrid).",
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
+      "check": {
+        "type": "feed",
+        "kind": "greenhouse",
+        "board": "snorkelai",
+        "title": "Research Internship — Open Benchmarks Red Team"
+      },
+      "added": "2026-12-07",
+      "found": "2026-12-07",
+      "checked": "2026-12-07",
+      "open": true,
+      "canada": "no",
+      "where": "Hidden by the scan: location as posted is San Francisco, CA (Hybrid), which is not open to someone working from Canada."
+    },
+    {
+      "id": "far-ai-redteam-attack-researcher",
+      "level": "new",
+      "title": "Redteam Attack Researcher",
+      "who": "FAR.AI",
+      "pay": "$40 – $60 per hour • Rate will vary based on experience.",
+      "ask": "Found by the weekly scan. Nobody has read this ad for you yet: open it and judge it yourself. Location as posted: Remote (International).",
+      "url": "https://jobs.ashbyhq.com/far.ai/a63c5b67-a5df-4772-9554-6d13bbec3db7",
+      "check": {
+        "type": "feed",
+        "kind": "ashby",
+        "board": "far.ai",
+        "title": "Redteam Attack Researcher"
+      },
+      "added": "2026-12-07",
+      "found": "2026-12-07",
+      "checked": "2026-12-07",
+      "open": true,
+      "canada": "anywhere",
+      "where": "Location as posted: Remote (International). Read the ad to be sure."
     }
   ],
-  "scanned": "2026-11-30",
-  "boards": 32
+  "scanned": "2026-12-07",
+  "boards": 31
 };
