@@ -645,8 +645,29 @@ window.RTP_JOBS = {
       "open": true,
       "canada": "anywhere",
       "where": "Location as posted: Remote (International). Read the ad to be sure."
+    },
+    {
+      "id": "openai-research-lead-jailbreak-robustness",
+      "level": "new",
+      "title": "Research Lead, Jailbreak Robustness",
+      "who": "OpenAI",
+      "pay": "$380K – $500K • Offers Equity",
+      "ask": "Found by the weekly scan. Nobody has read this ad for you yet: open it and judge it yourself. Location as posted: San Francisco.",
+      "url": "https://jobs.ashbyhq.com/openai/dab4b0b9-4405-462a-950e-d125746198d6",
+      "check": {
+        "type": "feed",
+        "kind": "ashby",
+        "board": "openai",
+        "title": "Research Lead, Jailbreak Robustness"
+      },
+      "added": "2026-12-14",
+      "found": "2026-12-14",
+      "checked": "2026-12-14",
+      "open": true,
+      "canada": "no",
+      "where": "Hidden by the scan: location as posted is San Francisco, which is not open to someone working from Canada."
     }
   ],
-  "scanned": "2026-12-07",
+  "scanned": "2026-12-14",
   "boards": 31
 };
