@@ -667,8 +667,71 @@ window.RTP_JOBS = {
       "open": true,
       "canada": "no",
       "where": "Hidden by the scan: location as posted is San Francisco, which is not open to someone working from Canada."
+    },
+    {
+      "id": "hiddenlayer-ai-red-teamer",
+      "level": "new",
+      "title": "AI Red Teamer",
+      "who": "HiddenLayer",
+      "pay": "Pay not stated in the job feed",
+      "ask": "Found by the weekly scan. Nobody has read this ad for you yet: open it and judge it yourself. Location as posted: Remote- US.",
+      "url": "https://job-boards.greenhouse.io/hiddenlayer/jobs/5327751007",
+      "check": {
+        "type": "feed",
+        "kind": "greenhouse",
+        "board": "hiddenlayer",
+        "title": "AI Red Teamer"
+      },
+      "added": "2026-12-21",
+      "found": "2026-12-21",
+      "checked": "2026-12-21",
+      "open": true,
+      "canada": "no",
+      "where": "Hidden by the scan: location as posted is Remote- US, which is not open to someone working from Canada."
+    },
+    {
+      "id": "10a-labs-ai-red-teamer",
+      "level": "new",
+      "title": "AI Red Teamer",
+      "who": "10a Labs",
+      "pay": "Pay not stated in the job feed",
+      "ask": "Found by the weekly scan. Nobody has read this ad for you yet: open it and judge it yourself. Location as posted: Washington, D.C..",
+      "url": "https://job-boards.greenhouse.io/10alabs/jobs/4002005009",
+      "check": {
+        "type": "feed",
+        "kind": "greenhouse",
+        "board": "10alabs",
+        "title": "AI Red Teamer"
+      },
+      "added": "2026-12-21",
+      "found": "2026-12-21",
+      "checked": "2026-12-21",
+      "open": true,
+      "canada": "no",
+      "where": "Hidden by the scan: location as posted is Washington, D.C., which is not open to someone working from Canada."
+    },
+    {
+      "id": "uk-ai-security-institute-expression-of-interest-red-team",
+      "level": "new",
+      "title": "Expression of Interest- Red Team",
+      "who": "UK AI Security Institute",
+      "pay": "Pay not stated in the job feed",
+      "ask": "Found by the weekly scan. Nobody has read this ad for you yet: open it and judge it yourself. Location as posted: London, UK.",
+      "url": "https://job-boards.eu.greenhouse.io/aisi/jobs/4875305101",
+      "check": {
+        "type": "feed",
+        "kind": "greenhouse",
+        "board": "aisi",
+        "title": "Expression of Interest- Red Team"
+      },
+      "added": "2026-12-21",
+      "found": "2026-12-21",
+      "checked": "2026-12-21",
+      "open": true,
+      "canada": "no",
+      "where": "Hidden by the scan: location as posted is London, UK, which is not open to someone working from Canada."
     }
   ],
-  "scanned": "2026-12-14",
+  "scanned": "2026-12-21",
   "boards": 31
 };
