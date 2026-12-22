@@ -1,7 +1,7 @@
 // Job ads for the Jobs tab. tools/check_jobs.py re-checks every link and rewrites this file,
 // so edit it by hand only to add or remove an ad. Everything after the equals sign is plain JSON.
 window.RTP_JOBS = {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "ads": [
     {
       "id": "alignerr-red-team-tester",
@@ -19,7 +19,7 @@ window.RTP_JOBS = {
         ]
       },
       "added": "2026-11-17",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "check",
       "where": "Alignerr says it welcomes people from around the world, but its FAQ lists only US ID cards for the identity check. Ask them before you count on it."
@@ -59,7 +59,7 @@ window.RTP_JOBS = {
         ]
       },
       "added": "2026-11-17",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "anywhere",
       "where": "The ad says remote and names no country limit."
@@ -98,7 +98,7 @@ window.RTP_JOBS = {
         "title": "Data Annotation Specialist, Safety"
       },
       "added": "2026-11-17",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "yes",
       "where": "Open to people in Canada or the US, as the ad says."
@@ -119,7 +119,7 @@ window.RTP_JOBS = {
         ]
       },
       "added": "2026-11-17",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "check",
       "where": "Alignerr says it welcomes people from around the world, but its FAQ lists only US ID cards for the identity check. Ask them before you count on it."
@@ -139,7 +139,7 @@ window.RTP_JOBS = {
         ]
       },
       "added": "2026-11-17",
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "yes",
       "where": "Canada is on the ad's list of countries that can apply."
@@ -178,7 +178,7 @@ window.RTP_JOBS = {
         ]
       },
       "added": "2026-11-17",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "anywhere",
       "where": "The ad says remote and names no country limit; Turing hires worldwide."
@@ -199,7 +199,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-11-19",
       "found": "2026-11-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden: needs you to live in, or be allowed to work in, the US."
@@ -242,7 +242,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-11-19",
       "found": "2026-11-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden: needs you to live in, or be allowed to work in, the US."
@@ -263,7 +263,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-11-19",
       "found": "2026-11-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden: needs you to live in, or be allowed to work in, the US."
@@ -284,7 +284,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-11-19",
       "found": "2026-11-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden: needs you to live in, or be allowed to work in, the US."
@@ -327,7 +327,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-11-19",
       "found": "2026-11-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden: needs you to live in, or be allowed to work in, the US."
@@ -348,7 +348,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-11-19",
       "found": "2026-11-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden: needs you to live in, or be allowed to work in, the US."
@@ -369,7 +369,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-11-19",
       "found": "2026-11-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden: needs you to live in, or be allowed to work in, the US."
@@ -390,7 +390,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-11-19",
       "found": "2026-11-19",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "anywhere",
       "where": "The ad says remote globally; outside the US you are hired through a partner company, so no US work permit is needed."
@@ -430,7 +430,7 @@ window.RTP_JOBS = {
         ]
       },
       "added": "2026-11-23",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "check",
       "where": "The page names no place at all. Job sites list it as worldwide, but ask Trajectory Labs before you count on it."
@@ -450,7 +450,7 @@ window.RTP_JOBS = {
         ]
       },
       "added": "2026-11-23",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "check",
       "where": "The page names no place at all. Job sites list it as worldwide, but ask Syntony before you count on it."
@@ -471,7 +471,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-11-23",
       "found": "2026-11-23",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden: needs you to live in, or be allowed to work in, the US."
@@ -492,7 +492,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-11-23",
       "found": "2026-11-23",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden: needs you to live in, or be allowed to work in, the US."
@@ -579,7 +579,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-11-23",
       "found": "2026-11-23",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden by the scan: location as posted is London, which is not open to someone working from Canada."
@@ -600,7 +600,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-12-07",
       "found": "2026-12-07",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden by the scan: location as posted is Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC, which is not open to someone working from Canada."
@@ -621,7 +621,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-12-07",
       "found": "2026-12-07",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden by the scan: location as posted is San Francisco, CA (Hybrid), which is not open to someone working from Canada."
@@ -642,7 +642,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-12-07",
       "found": "2026-12-07",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "anywhere",
       "where": "Location as posted: Remote (International). Read the ad to be sure."
@@ -663,7 +663,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-12-14",
       "found": "2026-12-14",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden by the scan: location as posted is San Francisco, which is not open to someone working from Canada."
@@ -684,7 +684,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-12-21",
       "found": "2026-12-21",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden by the scan: location as posted is Remote- US, which is not open to someone working from Canada."
@@ -705,7 +705,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-12-21",
       "found": "2026-12-21",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden by the scan: location as posted is Washington, D.C., which is not open to someone working from Canada."
@@ -726,7 +726,7 @@ window.RTP_JOBS = {
       },
       "added": "2026-12-21",
       "found": "2026-12-21",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "open": true,
       "canada": "no",
       "where": "Hidden by the scan: location as posted is London, UK, which is not open to someone working from Canada."
