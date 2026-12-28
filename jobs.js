@@ -733,6 +733,6 @@ window.RTP_JOBS = {
       "where": "Hidden by the scan: location as posted is London, UK, which is not open to someone working from Canada."
     }
   ],
-  "scanned": "2026-12-21",
+  "scanned": "2026-12-28",
   "boards": 31
 };
